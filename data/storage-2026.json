@@ -1,0 +1,575 @@
+{
+  "source": "TARIFARIO_SOLO_BODEGAS_2026 (2) (1).xlsx",
+  "sheet": "Precios normales",
+  "units": "COP mensual, m3, m2 aproximados",
+  "products": [
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 2,
+      "area": 0.8,
+      "monthly": 125000,
+      "row": 2
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 3,
+      "area": 1.2,
+      "monthly": 160000,
+      "row": 3
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 5,
+      "area": 2,
+      "monthly": 220000,
+      "row": 4
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 7,
+      "area": 2.8,
+      "monthly": 280000,
+      "row": 5
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 10,
+      "area": 4,
+      "monthly": 380000,
+      "row": 6
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 15,
+      "area": 6,
+      "monthly": 555000,
+      "row": 7
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 20,
+      "area": 8,
+      "monthly": 600000,
+      "row": 8
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 25,
+      "area": 10,
+      "monthly": 690000,
+      "row": 9
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 30,
+      "area": 12,
+      "monthly": 830000,
+      "row": 10
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 35,
+      "area": 14,
+      "monthly": 930000,
+      "row": 11
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 40,
+      "area": 16,
+      "monthly": 1060000,
+      "row": 12
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 45,
+      "area": 18,
+      "monthly": 1190000,
+      "row": 13
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 50,
+      "area": 20,
+      "monthly": 1320000,
+      "row": 14
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 55,
+      "area": 22,
+      "monthly": 1450000,
+      "row": 15
+    },
+    {
+      "city": "barranquilla",
+      "shared": false,
+      "volume": 60,
+      "area": 24,
+      "monthly": 1590000,
+      "row": 16
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 1,
+      "area": 0.4,
+      "monthly": 95000,
+      "row": 17
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 2,
+      "area": 0.8,
+      "monthly": 120000,
+      "row": 18
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 3,
+      "area": 1.2,
+      "monthly": 150000,
+      "row": 19
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 5,
+      "area": 2,
+      "monthly": 190000,
+      "row": 20
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 6,
+      "area": 2.4,
+      "monthly": 228000,
+      "row": 21
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 7,
+      "area": 2.8,
+      "monthly": 266000,
+      "row": 22
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 8,
+      "area": 3.2,
+      "monthly": 304000,
+      "row": 23
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 10,
+      "area": 4,
+      "monthly": 340000,
+      "row": 24
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 15,
+      "area": 6,
+      "monthly": 450000,
+      "row": 25
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 20,
+      "area": 8,
+      "monthly": 500000,
+      "row": 26
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 25,
+      "area": 10,
+      "monthly": 625000,
+      "row": 27
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 30,
+      "area": 12,
+      "monthly": 750000,
+      "row": 28
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 35,
+      "area": 14,
+      "monthly": 805000,
+      "row": 29
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 40,
+      "area": 16,
+      "monthly": 920000,
+      "row": 30
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 45,
+      "area": 18,
+      "monthly": 1035000,
+      "row": 31
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 50,
+      "area": 20,
+      "monthly": 1150000,
+      "row": 32
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 55,
+      "area": 22,
+      "monthly": 1265000,
+      "row": 33
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 60,
+      "area": 24,
+      "monthly": 1380000,
+      "row": 34
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 65,
+      "area": 26,
+      "monthly": 1495000,
+      "row": 35
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 70,
+      "area": 28,
+      "monthly": 1610000,
+      "row": 36
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 80,
+      "area": 32,
+      "monthly": 1840000,
+      "row": 37
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 90,
+      "area": 36,
+      "monthly": 2070000,
+      "row": 38
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 100,
+      "area": 40,
+      "monthly": 2300000,
+      "row": 39
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 150,
+      "area": 60,
+      "monthly": 3450000,
+      "row": 40
+    },
+    {
+      "city": "bogota",
+      "shared": false,
+      "volume": 175,
+      "area": 70,
+      "monthly": 4025000,
+      "row": 41
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 1,
+      "area": 0.4,
+      "monthly": 55300,
+      "row": 42
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 2,
+      "area": 0.8,
+      "monthly": 69300,
+      "row": 43
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 3,
+      "area": 1.2,
+      "monthly": 86100,
+      "row": 44
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 5,
+      "area": 2,
+      "monthly": 102200,
+      "row": 45
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 6,
+      "area": 2.4,
+      "monthly": 122600,
+      "row": 46
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 7,
+      "area": 2.8,
+      "monthly": 143600,
+      "row": 47
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 8,
+      "area": 3.2,
+      "monthly": 163800,
+      "row": 48
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 10,
+      "area": 4,
+      "monthly": 204400,
+      "row": 49
+    },
+    {
+      "city": "bogota",
+      "shared": true,
+      "volume": 15,
+      "area": 6,
+      "monthly": 275800,
+      "row": 50
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 2,
+      "area": 0.8,
+      "monthly": 120000,
+      "row": 51
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 5,
+      "area": 2,
+      "monthly": 250000,
+      "row": 52
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 10,
+      "area": 4,
+      "monthly": 360000,
+      "row": 53
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 15,
+      "area": 6,
+      "monthly": 450000,
+      "row": 54
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 20,
+      "area": 8,
+      "monthly": 500000,
+      "row": 55
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 25,
+      "area": 10,
+      "monthly": 625000,
+      "row": 56
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 30,
+      "area": 12,
+      "monthly": 750000,
+      "row": 57
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 35,
+      "area": 14,
+      "monthly": 805000,
+      "row": 58
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 40,
+      "area": 16,
+      "monthly": 920000,
+      "row": 59
+    },
+    {
+      "city": "cali",
+      "shared": false,
+      "volume": 45,
+      "area": 18,
+      "monthly": 1035000,
+      "row": 60
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 2,
+      "area": 0.8,
+      "monthly": 130000,
+      "row": 61
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 10,
+      "area": 4,
+      "monthly": 380000,
+      "row": 62
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 15,
+      "area": 6,
+      "monthly": 570000,
+      "row": 63
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 20,
+      "area": 8,
+      "monthly": 700000,
+      "row": 64
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 25,
+      "area": 10,
+      "monthly": 750000,
+      "row": 65
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 30,
+      "area": 12,
+      "monthly": 900000,
+      "row": 66
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 35,
+      "area": 14,
+      "monthly": 1050000,
+      "row": 67
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 40,
+      "area": 16,
+      "monthly": 1200000,
+      "row": 68
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 45,
+      "area": 18,
+      "monthly": 1350000,
+      "row": 69
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 50,
+      "area": 20,
+      "monthly": 1500000,
+      "row": 70
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 60,
+      "area": 24,
+      "monthly": 1800000,
+      "row": 71
+    },
+    {
+      "city": "medellin",
+      "shared": false,
+      "volume": 70,
+      "area": 28,
+      "monthly": 2100000,
+      "row": 72
+    }
+  ]
+}

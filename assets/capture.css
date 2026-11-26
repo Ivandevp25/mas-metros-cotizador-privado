@@ -1,0 +1,93 @@
+/* ============================================================
+   Más Metros Cotizador · 0.5.27 · Modo solo captura
+   Se aplica cuando Más Metros > Ajustes > «Modo solo captura» está
+   activo (clase .mmc--capture en la raíz del cotizador).
+   Oculta precios, recomendaciones, reserva y pago con Wompi.
+   ============================================================ */
+
+/* Pantalla final: solo queda el resumen sin precios */
+.mmq .mmc--capture .mmc-proposal__panel:not(.mmc-proposal__summary),
+.mmq .mmc--capture .mmc-proposal__contact,
+.mmq .mmc--capture [data-ref="mmcPagar"],
+.mmq .mmc--capture [data-ref="mmcReserveStatus"],
+.mmq .mmc--capture [data-ref="mmcPaymentNote"],
+.mmq .mmc--capture [data-ref="mmcQuoteStatus"]:empty {
+  display: none !important;
+}
+
+/* Solo queda el botón de asesor en la fila de acciones */
+.mmq .mmc--capture .mmc-proposal__actions { grid-template-columns: 1fr; }
+
+/* Bloque de envío */
+.mmq .mmc--capture .mmc-capture {
+  margin: 0 0 16px;
+  display: grid;
+  gap: 14px;
+}
+.mmq .mmc--capture .mmc-capture__intro {
+  margin: 0;
+  color: var(--text-sec, #5B6B7F);
+  font-size: 15px;
+  line-height: 1.55;
+  text-align: center;
+}
+.mmq .mmc--capture .mmc-capture__send {
+  width: 100%;
+  min-height: 58px;
+  font-size: 17px;
+  box-shadow: 0 14px 28px rgba(229, 82, 0, .28);
+}
+.mmq .mmc--capture .mmc-capture__send.is-sent,
+.mmq .mmc--capture .mmc-capture__send.is-sent:disabled {
+  background: #EAF8EE !important;
+  border-color: #B8E4C7 !important;
+  color: #18733A !important;
+  box-shadow: none;
+  opacity: 1;
+  cursor: default;
+}
+
+/* Mensaje de gracias */
+.mmq .mmc--capture .mmc-capture__thanks {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 20px 22px;
+  border: 1px solid #B8E4C7;
+  border-radius: 12px;
+  background: #EAF8EE;
+  color: #18733A;
+  text-align: left;
+}
+.mmq .mmc--capture .mmc-capture__thanks[hidden] { display: none; }
+.mmq .mmc--capture .mmc-capture__check {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #18733A;
+  color: #fff;
+  font-weight: 800;
+  font-size: 17px;
+}
+.mmq .mmc--capture .mmc-capture__thanks strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 4px;
+  color: #145C2F;
+}
+.mmq .mmc--capture .mmc-capture__thanks p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #18733A;
+}
+.mmq .mmc--capture .mmc-capture__thanks .mmc-capture__ticket { margin-top: 8px; }
+.mmq .mmc--capture .mmc-capture__ticket b { white-space: nowrap; }
+
+@media (max-width: 640px) {
+  .mmq .mmc--capture .mmc-capture__send { min-height: 54px; font-size: 16px; }
+  .mmq .mmc--capture .mmc-capture__thanks { padding: 16px; }
+}

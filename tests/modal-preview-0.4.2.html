@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vista local · Confirmación de pago Más Metros</title>
+  <link rel="stylesheet" href="../assets/fonts.css">
+  <link rel="stylesheet" href="../assets/reference.css">
+  <link rel="stylesheet" href="../assets/quotation.css">
+  <link rel="stylesheet" href="../assets/integration.css">
+  <style>
+    html,body{margin:0;min-height:100%;background:#edf2f7;font-family:"Hanken Grotesk",Arial,sans-serif}
+    .preview-note{position:fixed;left:16px;top:14px;z-index:2147483001;margin:0;padding:8px 12px;border-radius:999px;background:#102b50;color:#fff;font:600 12px/1.2 Arial,sans-serif;box-shadow:0 5px 20px rgba(0,0,0,.22)}
+    .mock-page{position:relative;z-index:2147483001;max-width:980px;margin:48px auto;padding:24px}
+    .mock-nav{height:48px;border-radius:10px;background:#102b50;margin-bottom:24px}
+    .mock-card{background:#fff;border-radius:18px;padding:28px;box-shadow:0 14px 40px rgba(22,42,70,.12)}
+    .mock-line{height:14px;border-radius:7px;background:#e7edf4;margin:13px 0}.mock-line.short{width:45%}.mock-line.medium{width:72%}
+  </style>
+</head>
+<body>
+  <p class="preview-note">Vista local · no realiza pagos</p>
+  <main class="mock-page" aria-hidden="true">
+    <div class="mock-nav"></div>
+    <div class="mock-card">
+      <div class="mock-line short"></div><div class="mock-line medium"></div><div class="mock-line"></div>
+      <div class="mock-line"></div><div class="mock-line medium"></div><div class="mock-line short"></div>
+    </div>
+  </main>
+      <div class="mmc-payment-modal is-success">
+        <div class="mmc-payment-modal__backdrop"></div>
+        <section class="mmc-payment-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="payment-title" aria-describedby="payment-message" tabindex="-1">
+          <div class="mmc-payment-modal__icon" aria-hidden="true"><span>&#10003;</span></div>
+          <p class="mmc-payment-modal__eyebrow">Pago seguro</p>
+          <h2 id="payment-title">¡Tu pago fue aprobado!</h2>
+          <p id="payment-message">Tu pedido fue procesado correctamente. En breve nuestro equipo se pondrá en contacto contigo.</p>
+          <p class="mmc-payment-modal__detail">Pedido #25836 · Cotización MM-1042</p>
+          <div class="mmc-payment-modal__actions">
+            <button type="button" class="mmc__btn mmc__btn--ghost">Entendido</button>
+          </div>
+        </section>
+      </div>
+</body>
+</html>

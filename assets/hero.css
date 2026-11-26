@@ -1,0 +1,161 @@
+/* ============================================================
+   Más Metros Cotizador · 0.5.25 · Sección "Tu bodega y mudanza, a unos clics."
+
+   SOLO PRESENTACIÓN. Se carga únicamente con los shortcodes de diseño
+   [mas_metros_cotizador_diseno_X] (clase .mmq--hero). No toca data-ref,
+   IDs, campos ni lógica del asistente.
+
+   Colores de marca: azul #122F4B · naranja #E55200
+   Fondo: assets/hero-bg.svg (corredor de bodegas con puerta naranja).
+   ============================================================ */
+
+.mmq.mmq--hero{
+  --mmq-navy:#122F4B;
+  --mmq-navy-deep:#0B1F33;
+  --mmq-accent:var(--mmc-brand-orange,#E55200);
+  background:#122F4B url('hero-bg.svg') 62% 40% / cover no-repeat;
+  padding:96px 0 104px;
+}
+
+/* Sin patrón de cuadros: solo un velo oscuro para que texto y tarjeta se lean bien */
+.mmq.mmq--hero::before{
+  inset:0;
+  background-color:transparent;
+  background-image:
+    radial-gradient(60% 50% at 50% 28%,rgba(18,47,75,.72) 0%,rgba(18,47,75,.38) 55%,rgba(18,47,75,0) 100%);
+}
+.mmq.mmq--hero::after{display:none}
+
+/* ---------- Encabezado centrado ---------- */
+.mmq--hero .mmq__in{text-align:center}
+.mmq--hero .mmq__head{max-width:980px;margin:0 auto}
+
+.mmq--hero .mmq__badge{
+  gap:10px;padding:9px 18px;
+  font-size:12px;font-weight:700;letter-spacing:.14em;
+  color:#fff;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.28);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.mmq--hero .mmq__badge-dot{
+  width:8px;height:8px;border-radius:50%;flex:0 0 8px;
+  background:var(--mmq-accent);box-shadow:0 0 0 4px rgba(229,82,0,.25);
+}
+
+.mmq.mmq--hero .mmq__title{
+  margin:24px 0 0;
+  font-size:clamp(38px,6vw,76px);
+  line-height:1;letter-spacing:-.035em;font-weight:800;color:#fff;
+  text-shadow:0 4px 30px rgba(5,15,28,.45);
+}
+.mmq--hero .mmq__title-accent{display:block;color:var(--mmq-accent)}
+
+.mmq.mmq--hero .mmq__sub{
+  margin:20px auto 0;max-width:46ch;
+  font-size:clamp(16px,1.6vw,20px);line-height:1.5;font-weight:500;
+  color:#E6EDF6;
+}
+
+/* ---------- Tarjeta del cotizador (centrada) ---------- */
+.mmq--hero .mmc{
+  margin:44px auto 0;
+  max-width:var(--mmc-w);
+  border-radius:20px;
+  box-shadow:0 30px 70px rgba(3,12,24,.55),0 0 0 1px rgba(255,255,255,.06);
+}
+/* La barra navy superior no está en la propuesta */
+.mmq--hero .mmc__topbar{display:none}
+.mmq--hero .mmc__body{padding-top:30px}
+
+/* Primer paso: sin "EMPECEMOS", título centrado y campos rectangulares */
+.mmq--hero .mmc__screen[data-screen="nombre"] .mmc__eyebrow{display:none}
+.mmq--hero .mmc .mmc__screen[data-screen="nombre"] .mmc__title{text-align:center;font-size:clamp(23px,2.6vw,32px)}
+.mmq--hero .mmc .mmc__screen[data-screen="nombre"] .mmc__input{border-radius:12px!important}
+
+/* ---------- Pie en el primer paso: CTA naranja a todo el ancho ---------- */
+.mmq--hero .mmc__footer{flex-wrap:wrap}
+.mmq--hero .mmc__footer:has([id="next-empecemos"]){border-top:0;padding-top:0}
+.mmq--hero .mmc__footer:has([id="next-empecemos"]) .mmc__btn--ghost.is-hidden{display:none}
+
+.mmq--hero .mmc [id="next-empecemos"]{
+  flex:1 1 100%;width:100%;grid-column:1 / -1;
+  min-height:56px;border-radius:12px;
+  font-size:0;letter-spacing:0;
+  box-shadow:0 14px 28px rgba(229,82,0,.32);
+}
+/* El texto real del botón sigue siendo "Siguiente →" (no cambia para GTM);
+   en el primer paso se muestra "Cotizar servicio →". */
+.mmq--hero .mmc [id="next-empecemos"]::before{
+  content:"Cotizar servicio  \2192";
+  font-size:18px;font-weight:700;letter-spacing:.005em;white-space:pre;
+}
+.mmq--hero .mmc [id="next-empecemos"]:not([disabled]):hover{transform:translateY(-1px)}
+.mmq.mmq--hero .mmc [id="next-empecemos"][disabled]{
+  background:var(--orange)!important;opacity:.8;box-shadow:none;
+}
+
+/* ---------- Bloque "3 pasos" + asesor (solo en el primer paso) ---------- */
+.mmq--hero .mmc__promo{display:none;flex:1 1 100%;grid-column:1 / -1;width:100%}
+.mmq--hero [id="next-empecemos"] ~ .mmc__promo{display:block}
+
+.mmq--hero .mmc__promo-steps{
+  list-style:none;margin:22px 0 0;padding:0;
+  display:flex;align-items:center;justify-content:center;gap:14px;
+}
+.mmq--hero .mmc__promo-steps li{
+  display:flex;align-items:center;gap:9px;margin:0;padding:0;
+  font-size:14px;font-weight:600;line-height:1.25;color:var(--navy);white-space:nowrap;
+}
+.mmq--hero .mmc__promo-steps li + li::before{
+  content:"";width:clamp(18px,4vw,46px);height:1.5px;background:#D5DCE6;margin-right:5px;
+}
+.mmq--hero .mmc__promo-steps svg{
+  width:24px;height:24px;flex:0 0 24px;
+  fill:none;stroke:var(--navy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;
+}
+.mmq--hero .mmc__promo-help{
+  margin:20px 0 0;padding-top:16px;border-top:1px solid var(--border);
+  text-align:center;font-size:13.5px;color:#7A889C;
+}
+.mmq--hero .mmc__promo-help a,
+.mmq--hero .mmc__promo-help a:visited{
+  color:var(--navy)!important;font-weight:700;text-decoration:underline;text-underline-offset:3px;
+}
+.mmq--hero .mmc__promo-help a:hover{color:var(--orange)!important}
+
+/* ---------- Tableta ---------- */
+@media (max-width:960px){
+  .mmq.mmq--hero{padding:68px 0 76px;background-position:70% 30%}
+}
+
+/* El CTA queda alineado con los campos (mismo margen lateral que el cuerpo) */
+@media (max-width:768px){
+  .mmq--hero .mmc__footer:has([id="next-empecemos"]){padding-inline:clamp(18px,4vw,28px)}
+}
+
+/* ---------- Celular ---------- */
+@media (max-width:640px){
+  .mmq.mmq--hero{padding:52px 0 60px;background-position:78% 24%}
+  .mmq.mmq--hero::before{
+    background-image:linear-gradient(180deg,rgba(18,47,75,.7) 0%,rgba(18,47,75,.5) 45%,rgba(18,47,75,.7) 100%);
+  }
+  .mmq.mmq--hero .mmq__title{font-size:clamp(34px,10vw,46px);margin-top:18px}
+  .mmq.mmq--hero .mmq__sub{font-size:16px;margin-top:14px}
+  .mmq--hero .mmq__badge{font-size:11px;padding:8px 14px}
+  .mmq--hero .mmc{margin-top:30px;border-radius:16px}
+  .mmq--hero .mmc__footer:has([id="next-empecemos"]){display:flex;padding-top:0;padding-inline:16px}
+  .mmq--hero .mmc [id="next-empecemos"]{min-height:54px}
+  .mmq--hero .mmc [id="next-empecemos"]::before{font-size:17px}
+
+  /* Los 3 pasos pasan a tres columnas con el ícono arriba */
+  .mmq--hero .mmc__promo-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}
+  .mmq--hero .mmc__promo-steps li{flex-direction:column;gap:6px;text-align:center;white-space:normal;font-size:12.5px}
+  .mmq--hero .mmc__promo-steps li + li::before{display:none}
+  .mmq--hero .mmc__promo-help{font-size:13px;margin-top:16px}
+}
+
+@media (max-width:360px){
+  .mmq--hero .mmc__footer:has([id="next-empecemos"]){padding-inline:12px}
+  .mmq--hero .mmc__promo-steps li{font-size:11.5px}
+  .mmq--hero .mmc [id="next-empecemos"]::before{font-size:16px}
+}

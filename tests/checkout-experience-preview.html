@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vista previa · Pago Más Metros</title>
+  <link rel="stylesheet" href="../assets/fonts.css">
+  <link rel="stylesheet" href="../assets/checkout-experience.css">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { color: #15253b; font-family: "Hanken Grotesk", Arial, sans-serif; }
+    .site-header { position: absolute; z-index: 5; top: 24px; right: 50%; display: flex; width: min(1100px, calc(100% - 32px)); min-height: 72px; align-items: center; justify-content: space-between; padding: 0 28px; transform: translateX(50%); border-radius: 14px; background: rgba(255,255,255,.92); box-shadow: 0 18px 50px rgba(8,25,50,.16); color: #17345b; }
+    .site-header strong { font-size: 17px; }
+    .site-header span { color: #ff6500; }
+    .site-header nav { color: #627085; font-size: 13px; }
+    .preview-switch { position: fixed; z-index: 9; right: 18px; bottom: 18px; padding: 11px 16px; border-radius: 999px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.18); color: #17345b; font-size: 12px; font-weight: 800; text-decoration: none; }
+  </style>
+</head>
+<body class="woocommerce-order-pay woocommerce-checkout woocommerce-page">
+  <header class="site-header"><strong><span>▮▮▮</span> MÁS METROS</strong><nav>Bodegas &nbsp;&nbsp; Mudanzas &nbsp;&nbsp; Empresas &nbsp;&nbsp; Quiénes somos</nav></header>
+  <main id="content" class="site-main">
+    <div class="page-header"><h1 class="entry-title">Pagar por el pedido</h1></div>
+    <div class="page-content"><div class="woocommerce" id="preview-checkout"></div></div>
+  </main>
+  <a class="preview-switch" id="preview-switch" href="#receipt">Cambiar de variante</a>
+  <script>
+    (function () {
+      var checkout = document.getElementById('preview-checkout');
+      var receipt = location.hash === '#receipt';
+      checkout.innerHTML = receipt
+        ? '<div class="woocommerce-notices-wrapper"></div>' +
+          '<ul class="order_details"><li class="order">Número de pedido:<strong>25390</strong></li><li class="date">Fecha:<strong>octubre 9, 2026</strong></li><li class="total">Total:<strong>$ 239.400</strong></li><li class="method">Método de pago:<strong>Wompi</strong></li></ul>' +
+          '<div class="wompi-button-holder" id="wompi-button"><button class="waybox-button">Paga con <strong>Wompi</strong></button></div><div class="clear"></div>'
+        : '<div class="woocommerce-notices-wrapper"></div>' +
+          '<ul class="woocommerce-error"><li>Estás pagando por un pedido de invitado. Continúa solo si reconoces este pedido.</li></ul>' +
+          '<form id="order_review"><table class="shop_table"><thead><tr><th>Producto</th><th>Cantidad</th><th>Totales</th></tr></thead><tbody></tbody><tfoot><tr><th colspan="2">Subtotal:</th><td>$ 0</td></tr><tr><th colspan="2">Reserva de cotización MM-25389:</th><td>$ 239.400</td></tr><tr><th colspan="2">Total:</th><td>$ 239.400</td></tr><tr><th colspan="2">Método de pago:</th><td>Wompi</td></tr></tfoot></table>' +
+          '<div id="payment"><ul class="wc_payment_methods payment_methods methods"><li class="wc_payment_method"><label>Wompi<img alt="Wompi" src="https://masmetros.seomos.com/wp-content/plugins/wompi-portal-de-pagos/assets/img/wompi-logo.png"></label><div class="payment_box"><p>Pay via Wompi gateway.</p></div></li></ul><div class="form-row"><div class="woocommerce-privacy-policy-text"><p>Tus datos personales se utilizarán para procesar tu pedido y mejorar tu experiencia.</p></div><button id="place_order" class="button alt">Pagar por el pedido</button></div></div></form>';
+      document.getElementById('preview-switch').href = receipt ? '#form' : '#receipt';
+      document.getElementById('preview-switch').addEventListener('click', function () { setTimeout(function () { location.reload(); }, 10); });
+      window.MMCCheckoutExperience = { wompiLogo: 'https://masmetros.seomos.com/wp-content/plugins/wompi-portal-de-pagos/assets/img/wompi-logo.png' };
+    }());
+  </script>
+  <script src="../assets/checkout-experience.js"></script>
+</body>
+</html>
